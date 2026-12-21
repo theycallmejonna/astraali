@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --dark: #191629;
+    --purple: #28223F;
+    --light: #F4F0E8;
+    --gold: #E5D2A9;
+    --text: #302B3D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text);
+    background: var(--light);
+    line-height: 1.6;
+}
+
+/* NAVIGAATIO */
+
+header {
+    background: var(--dark);
+}
+
+.navbar {
+    max-width: 1200px;
+    min-height: 85px;
+    margin: 0 auto;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--gold);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* ETUSIVU */
+
+.hero {
+    min-height: 560px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #76658A;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 22px;
+}
+
+.hero-text {
+    max-width: 550px;
+    font-size: 15px;
+    color: #5D5864;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 21px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.button-primary {
+    background: #302943;
+    color: white;
+}
+
+.button-primary:hover {
+    background: #494064;
+}
+
+.button-secondary {
+    border: 1px solid #302943;
+    color: #302943;
+}
+
+.button-secondary:hover {
+    background: #E9E3EC;
+}
+
+/* KUUSYMBOLI */
+
+.moon {
+    width: 300px;
+    height: 300px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E6DCEC;
+    border-radius: 50%;
+}
+
+.moon-shape {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: var(--gold);
+    position: relative;
+}
+
+.moon-shape::after {
+    content: "";
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: #E6DCEC;
+    top: -13px;
+    right: -25px;
+}
+
+/* ALATUNNISTE */
+
+footer {
+    background: var(--light);
+    text-align: center;
+    padding: 18px;
+    font-size: 12px;
+    border-top: 1px solid #E5DED5;
+}
+
+/* MOBIILI */
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 22px;
+        gap: 40px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .moon {
+        width: 210px;
+        height: 210px;
+    }
+
+    .moon-shape {
+        width: 110px;
+        height: 110px;
+    }
+
+    .moon-shape::after {
+        width: 95px;
+        height: 95px;
+    }
+}
+
