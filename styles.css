@@ -1,13 +1,10 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
 
 :root {
-    --night: #17152D;
-    --night-light: #25213F;
-    --gold: #D8B88C;
-    --gold-light: #F0DDBB;
-    --lavender: #A58AB8;
-    --cream: #F4EFE7;
+    --dark: #191629;
+    --purple: #28223F;
+    --light: #F4F0E8;
+    --gold: #E5D2A9;
     --text: #302B3D;
 }
 
@@ -17,236 +14,113 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    background: var(--cream);
-    color: var(--text);
     font-family: 'Montserrat', sans-serif;
-    line-height: 1.7;
+    color: var(--text);
+    line-height: 1.6;
+    background: var(--light);
 }
 
 /* NAVIGAATIO */
 
 header {
-    background: var(--night);
-    border-bottom: 1px solid rgba(216, 184, 140, 0.25);
+    background: var(--dark);
 }
 
 .navbar {
-    max-width: 1200px;
-    min-height: 85px;
-    margin: 0 auto;
-    padding: 15px 35px;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    gap: 25px;
+    padding: 10px 20px 12px;
 }
 
 .logo {
-    color: var(--gold-light);
+    color: var(--gold);
     text-decoration: none;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 30px;
+    font-size: 19px;
     font-weight: 600;
-    letter-spacing: 4px;
+    margin-bottom: 7px;
 }
 
 .nav-links {
     display: flex;
-    align-items: center;
-    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
     list-style: none;
 }
 
 .nav-links a {
-    color: var(--cream);
+    display: block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: #302A49;
+    color: white;
     text-decoration: none;
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    transition: color 0.3s;
+    font-size: 11px;
 }
 
 .nav-links a:hover {
-    color: var(--gold);
+    background: #494064;
 }
 
-/* HERO */
+/* ETUSIVUN TERVETULOALUE */
 
 .hero {
-    position: relative;
-    min-height: 650px;
+    min-height: 220px;
+    padding: 30px 20px;
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 90px 25px;
-    overflow: hidden;
-    color: var(--cream);
-
-    background:
-        radial-gradient(circle at 15% 20%, rgba(240, 221, 187, 0.5) 1px, transparent 2px),
-        radial-gradient(circle at 80% 30%, rgba(240, 221, 187, 0.5) 1px, transparent 2px),
-        radial-gradient(circle at 30% 75%, rgba(240, 221, 187, 0.4) 1px, transparent 2px),
-        radial-gradient(circle at 70% 80%, rgba(240, 221, 187, 0.4) 1px, transparent 2px),
-        radial-gradient(ellipse at center, #34294E, #17152D 75%);
-    background-size: 180px 180px, 220px 220px, 250px 250px, 200px 200px, auto;
-}
-
-.hero-content {
-    max-width: 750px;
-    position: relative;
-    z-index: 2;
+    background: var(--purple);
+    color: white;
 }
 
 .eyebrow {
     color: var(--gold);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-bottom: 18px;
+    font-size: 10px;
+    margin-bottom: 5px;
 }
 
 .hero h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(52px, 8vw, 88px);
-    font-weight: 400;
-    line-height: 1.05;
-    margin-bottom: 25px;
-    color: var(--gold-light);
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--gold);
 }
 
 .hero-text {
-    max-width: 570px;
-    margin: 0 auto 35px;
-    color: #E1D9E8;
-    font-size: 14px;
-    line-height: 2;
+    font-size: 13px;
 }
 
-.button {
-    display: inline-block;
-    padding: 14px 28px;
-    border: 1px solid var(--gold);
-    color: var(--gold-light);
-    text-decoration: none;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    transition: all 0.3s;
-}
-
-.button:hover {
-    background: var(--gold);
-    color: var(--night);
-}
-
-.moon-decoration {
-    position: absolute;
-    right: 12%;
-    top: 12%;
-    font-size: 110px;
-    color: rgba(240, 221, 187, 0.18);
-}
-
-/* YLEISET OSIOT */
-
-.intro,
-.about {
-    padding: 90px 25px;
-    text-align: center;
-}
-
-.intro {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(34px, 5vw, 48px);
-    font-weight: 500;
-    color: var(--night);
-    margin-bottom: 22px;
-}
-
-.intro > p:last-child,
-.about > p:last-child {
-    max-width: 700px;
-    margin: 0 auto;
-    font-size: 14px;
-    line-height: 2;
-}
-
-/* TIETOA */
-
-.about {
-    background: #EAE3E9;
-}
-
-/* FOOTER */
+/* ALATUNNISTE */
 
 footer {
-    background: var(--night);
-    color: var(--cream);
+    background: var(--light);
     text-align: center;
-    padding: 40px 20px;
-}
-
-.footer-logo {
-    font-family: 'Cormorant Garamond', serif;
-    color: var(--gold-light);
-    font-size: 26px;
-    letter-spacing: 4px;
-}
-
-footer p:nth-child(2) {
-    font-size: 11px;
-    color: #C5B9D0;
-    letter-spacing: 2px;
-}
-
-.copyright {
-    margin-top: 20px;
+    padding: 12px 10px;
     font-size: 10px;
-    color: #93889F;
 }
 
 /* MOBIILINÄKYMÄ */
 
-@media (max-width: 750px) {
+@media (max-width: 600px) {
     .navbar {
-        flex-direction: column;
-        padding: 20px;
+        padding: 12px 10px;
     }
 
     .nav-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
+        gap: 5px;
     }
 
     .nav-links a {
         font-size: 10px;
+        padding: 5px 8px;
     }
 
     .hero {
-        min-height: 500px;
-    }
-
-    .moon-decoration {
-        right: 5%;
-        top: 5%;
-        font-size: 65px;
-    }
-
-    .intro,
-    .about {
-        padding: 65px 20px;
+        min-height: 200px;
     }
 }
