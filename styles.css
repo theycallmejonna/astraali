@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
 
 :root {
@@ -156,8 +157,6 @@ header {
 /* YLEISET OSIOT */
 
 .intro,
-.zodiac,
-.big-three,
 .about {
     padding: 90px 25px;
     text-align: center;
@@ -176,97 +175,12 @@ h2 {
     margin-bottom: 22px;
 }
 
-.intro>p:last-child,
-.about>p:last-child {
+.intro > p:last-child,
+.about > p:last-child {
     max-width: 700px;
     margin: 0 auto;
     font-size: 14px;
     line-height: 2;
-}
-
-/* HOROSKOOPPIMERKIT */
-
-.zodiac {
-    background: #EAE3E9;
-}
-
-.zodiac-grid {
-    max-width: 1050px;
-    margin: 45px auto 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 18px;
-}
-
-.zodiac-card {
-    padding: 30px 15px;
-    background: rgba(255, 255, 255, 0.65);
-    border: 1px solid rgba(165, 138, 184, 0.25);
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.zodiac-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(23, 21, 45, 0.1);
-}
-
-.zodiac-card span {
-    display: block;
-    font-size: 34px;
-    color: var(--lavender);
-    margin-bottom: 8px;
-}
-
-.zodiac-card h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 23px;
-    color: var(--night);
-}
-
-.zodiac-card p {
-    font-size: 11px;
-    color: #777080;
-    margin-top: 5px;
-}
-
-/* SYNTYMÄKARTTA */
-
-.big-three {
-    background: var(--cream);
-}
-
-.three-grid {
-    max-width: 1050px;
-    margin: 45px auto 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.three-grid article {
-    padding: 35px 25px;
-    background: var(--night);
-    color: var(--cream);
-}
-
-.three-grid span {
-    display: block;
-    font-size: 38px;
-    color: var(--gold);
-    margin-bottom: 15px;
-}
-
-.three-grid h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 25px;
-    color: var(--gold-light);
-    margin-bottom: 12px;
-}
-
-.three-grid p {
-    font-size: 12px;
-    line-height: 1.9;
-    color: #D7D0DF;
 }
 
 /* TIETOA */
@@ -331,17 +245,7 @@ footer p:nth-child(2) {
         font-size: 65px;
     }
 
-    .zodiac-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .three-grid {
-        grid-template-columns: 1fr;
-    }
-
     .intro,
-    .zodiac,
-    .big-three,
     .about {
         padding: 65px 20px;
     }
